@@ -84,4 +84,4 @@ This application is developed for educational and demonstration purposes only. I
 ## Application Screenshots
 
 ### Home Page
-![Home Page](assets/screenshots/home-page.png)
+![home page](assets/screenshots/home-page.png)
