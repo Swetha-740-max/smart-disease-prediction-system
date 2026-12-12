@@ -81,3 +81,7 @@ The current demonstration dataset contains only eight records. Therefore, its pr
 
 ## Disclaimer
 This application is developed for educational and demonstration purposes only. It does not replace professional medical advice.
+## Application Screenshots
+
+### Home Page
+![Home Page](assets/screenshots/home-page.png)
